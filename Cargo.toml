@@ -1,0 +1,9 @@
+[workspace]
+resolver = "3"
+members = ["home-accounting-client", "home-accounting-server"]
+
+[workspace.dependencies]
+rusqlite = { version = "0.37.0" }
+serde = { version = "1.0.228" }
+serde_json = { version = "1.0.145" }
+thiserror = { version = "2.0.17" }
