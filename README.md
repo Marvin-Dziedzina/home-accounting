@@ -11,8 +11,7 @@ It has a simple interface to use and is capable to sync the local transactions t
 
 A transaction consists of:
 - Account
-- Expense / Income
-- Amount
+- Amount (with the respective sign for expenses and income)
 - Date / Time
 - Payee / Payer
 - Category
